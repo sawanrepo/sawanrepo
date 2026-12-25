@@ -1,143 +1,220 @@
-# Hi there 👋, I'm Sawan Kumar
 
-### Software Development | AI/ML | Backend Engineering
+# Hey, I'm Sawan Kumar 👋
 
-I'm a Computer Science Engineering undergraduate at **IIIT Kottayam (2024–2028)**, passionate about building practical software systems and AI-powered applications.
+<div align="center">
 
-I enjoy developing backend services, experimenting with Large Language Models, building intelligent agents, and exploring how AI can be integrated into real-world applications. I'm also strengthening my problem-solving skills and software engineering fundamentals.
+### AI/ML Engineer · AI Systems · Computer Vision
 
-- 🎓 B.Tech in Computer Science and Engineering at IIIT Kottayam
-- 💻 Interested in Software Development and Backend Engineering
-- 🤖 Exploring Agentic AI, LLMs, RAG, and model fine-tuning
-- ⚙️ Building applications with Python, FastAPI, LangChain, and LangGraph
-- 🦾 Exploring robotics, reinforcement learning, and imitation learning
-- 🧭 Mentor at BetaLabs, the technical club of IIIT Kottayam
+<a href="https://github.com/sawanrepo">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Practical+AI+Systems;Computer+Vision+%26+Efficient+ML;LLMs+%26+Agentic+AI;Backend+Engineering+%26+Robotics" alt="Typing SVG" />
+</a>
+
+<p>
+  <a href="https://github.com/sawanrepo"><img src="https://img.shields.io/badge/GitHub-sawanrepo-181717?style=flat-square&logo=github" /></a>
+  <a href="https://www.linkedin.com/in/sawan-kumar-603525326"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" /></a>
+  <a href="mailto:kumarsawan387@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
+</p>
+
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## About Me
 
-**Languages**
+I'm a Computer Science undergraduate at **IIIT Kottayam (2024–2028)** interested in building practical AI systems, efficient machine learning pipelines, and intelligent applications.
 
-Python · C++ · C · Java · JavaScript
+My work spans computer vision, deep learning, LLM-powered applications, agentic workflows, and backend engineering.
 
-**Backend Development**
+I enjoy going beyond model development — experimenting with architectures, benchmarking performance, evaluating retrieval quality, and building systems that can be deployed and tested.
 
-FastAPI · Flask · REST APIs · PostgreSQL · MySQL
+- 🔬 Exploring efficient ML systems, computer vision, and model deployment.
+- 🤖 Building LLM applications, RAG pipelines, and agentic workflows.
+- ⚙️ Working with PyTorch, FastAPI, LangGraph, and distributed training.
+- 🦾 Exploring robotics and simulation using ROS 2 and NVIDIA Isaac Sim.
+- 🎓 B.Tech CSE student at IIIT Kottayam.
+- 👨‍💻 Mentor at BetaLabs, IIIT Kottayam.
 
-**AI / Machine Learning**
+---
 
-PyTorch · Scikit-learn · Hugging Face Transformers · NLP · Deep Learning · LLM Fine-tuning
+## Technical Stack
 
-**Generative AI & Agentic Systems**
+**Languages & Core**
 
-LangChain · LangGraph · Retrieval-Augmented Generation (RAG) · Vector Search · Tool Calling · Gemini API
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-**Tools & Platforms**
+**Machine Learning & Computer Vision**
 
-Git · GitHub · Linux · Docker · Google Colab
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white)
+
+**LLMs & Agentic AI**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+
+**Backend, Deployment & Infrastructure**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 
 **Robotics**
 
-ROS 2 · NVIDIA Isaac Sim · Reinforcement Learning · Imitation Learning
+![ROS2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
+![NVIDIA Isaac Sim](https://img.shields.io/badge/NVIDIA_Isaac_Sim-76B900?style=flat-square&logo=nvidia&logoColor=white)
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🪟 [Winora — Windows AI Assistant](https://github.com/sawanrepo/WINDOW_AI_ASSISTANT)
+A selection of projects spanning machine learning, computer vision, LLM applications, and AI engineering.
 
-An AI-powered Windows assistant integrating intelligent tool execution with desktop automation.
+### 🔬 Machine Learning & AI Systems
 
-- Automates system operations such as volume and brightness control, shutdown, and restart.
-- Supports application launching and web search.
-- Explores the integration of LLM-powered workflows with operating-system functionality.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Technologies:** Python, LangChain, LangGraph
+#### [EdgeVision Inspector](https://github.com/sawanrepo/EdgeVisionInspector)
 
-### 📄 [Contract Review Bot](https://github.com/sawanrepo/Contract-review-bot)
+**Industrial Defect Detection & Edge Deployment**
 
-An AI-powered contract analysis assistant for querying legal documents and identifying relevant clauses.
+- Trained and evaluated YOLOX, SSDLite, and Faster R-CNN on NEU-DET.
+- Achieved 79.0% mAP@50 with SSDLite.
+- Benchmarked ONNX FP32 and INT8 CPU inference.
+- Built a FastAPI inference service with Docker and CI.
 
-- Processes PDF and TXT documents using document chunking and semantic retrieval.
-- Uses FAISS for vector search and LangGraph to orchestrate specialized workflows.
-- Supports contract summarization, clause-level risk analysis, and retrieval-augmented question answering.
-- Uses structured outputs and session memory to support contextual interactions.
+**79.0% mAP@50 · 34.07 ms P95**
 
-**Technologies:** Python, LangChain, LangGraph, FAISS, RAG, Streamlit
+`PyTorch` `Computer Vision` `ONNX` `FastAPI`
 
-### 💼 [AI Career Guidance Platform](https://github.com/sawanrepo/Ai-Career)
+</td>
+<td width="50%" valign="top">
 
-An AI-powered career guidance platform designed to provide personalized mentorship and career assistance.
+#### [TwinTrain (TwinGPT)](https://github.com/sawanrepo/Twingpt)
 
-- Features AI mentor conversations, career recommendations, and personalized learning paths.
-- Includes capabilities for resume analysis and mock interviews.
-- Combines a FastAPI backend with a React frontend.
+**Distributed Transformer Training**
 
-**Technologies:** Python, FastAPI, React, LangChain, PostgreSQL, Gemini API
+- Built a 93.13M parameter decoder-only Transformer from scratch.
+- Processed 245.76M training tokens.
+- Implemented 2-GPU DistributedDataParallel using NCCL.
+- Benchmarked distributed training against a single-GPU baseline.
 
-### 🚀 [Job Ready — AI Career Platform Backend](https://github.com/sawanrepo/JOB_READY_BACKEND)
+**1.55× speedup · 77.64% efficiency**
 
-A backend for an AI-powered career platform focused on resume analysis, resume tailoring, and AI-driven interview preparation.
+`PyTorch` `Transformers` `DDP` `CUDA`
 
-- Built backend services using FastAPI.
-- Integrates AI capabilities into career preparation workflows.
-- Works with PostgreSQL and supporting services for application functionality.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Technologies:** Python, FastAPI, PostgreSQL, Gemini API
+#### [Contract Review Bot](https://github.com/sawanrepo/Contract-review-bot)
 
-### 🧠 [LLM Fine-Tuning Experiments](https://github.com/sawanrepo/fine_tuning_session)
+**Hybrid RAG-Based Legal Assistant**
 
-Explored fine-tuning language models using a Harry Potter text dataset.
+- Built a hybrid retrieval pipeline combining FAISS and BM25.
+- Implemented LangGraph workflows with conditional routing.
+- Evaluated retrieval on a 10-contract CUAD subset.
+- Developed automated tests and offline evaluation.
 
-- Built text extraction and preprocessing workflows for preparing training data.
-- Experimented with model fine-tuning and inference.
-- Compared baseline and fine-tuned model behavior.
+**Recall@6: 43.85% → 63.78%**
 
-**Technologies:** Python, Transformers, NLP, LLM Fine-tuning
+`LangGraph` `Gemini` `FAISS` `BM25` `RAG`
 
-### 🎬 [Movie Recommender System](https://github.com/sawanrepo/movie-recommender)
+</td>
+<td width="50%" valign="top">
 
-A machine learning-based movie recommendation application that suggests similar movies based on a selected title.
+#### [Winora](https://github.com/sawanrepo/WINDOW_AI_ASSISTANT)
 
-- Uses precomputed similarity scores to generate recommendations.
-- Provides a web interface for selecting movies and exploring results.
+**Windows AI Desktop Assistant**
 
-**Technologies:** Python, Flask, Pandas, Machine Learning
+- Developed a LangGraph ReAct agent for desktop operations.
+- Integrated application launching and system-control tools.
+- Added offline speech recognition using Vosk.
+- Integrated AWS Polly for speech generation.
 
----
+**167 test executions · 166 passed**
 
-## 💼 Experience & Leadership
+`Python` `LangGraph` `Gemini` `Vosk` `AWS Polly`
 
-### AI Intern — DS Ventures LLP
+</td>
+</tr>
+</table>
 
-- Worked on robotic teleoperation dataset pipelines.
-- Explored robotic manipulation workflows using ROS 2 and NVIDIA Isaac Sim.
-- Gained practical exposure to reinforcement learning and imitation learning.
+### ⚙️ AI Engineering & Applications
 
-### Mentor — BetaLabs, IIIT Kottayam
+#### [Job Ready](https://github.com/sawanrepo/JOB_READY_BACKEND)
 
-- Mentor the college's technical club community across multiple technology-focused subclubs.
-- Support technical knowledge sharing, student initiatives, and community development.
+**AI Resume & Interview Preparation Platform**
 
----
+- Built backend services for resume analysis and job-specific tailoring.
+- Developed AI-powered audio/video mock interview workflows.
+- Implemented 43 API routes across six FastAPI routers.
+- Integrated PostgreSQL, Gemini, JWT authentication, and AWS services.
 
-## 🎯 Currently Focused On
-
-- Strengthening Data Structures and Algorithms using C++.
-- Improving backend engineering and software development fundamentals.
-- Exploring Agentic AI, RAG architectures, and LLM fine-tuning.
-- Learning system design, scalable architectures, and maintainable software development.
-- Building practical projects that combine software engineering with AI.
-
----
-
-## 🤝 Connect With Me
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/sawan-kumar-603525326)
-- 🐙 [GitHub](https://github.com/sawanrepo)
-- 📧 [Email](mailto:kumarsawan387@gmail.com)
+`FastAPI` `PostgreSQL` `Gemini` `AWS` `JWT`
 
 ---
 
-*Building software. Exploring AI. Learning by doing.* 🚀
+## Experience
+
+**AI Intern — DS Ventures LLP**
+
+*August 2025 – January 2026*
+
+- Developed robotic teleoperation and data-collection pipelines integrating Franka Panda and SO-101 robots.
+- Worked with ROS 2 and NVIDIA Isaac Sim for simulation-based data collection.
+- Implemented episode recording and automatic simulation reset workflows.
+- Converted teleoperation data into Hugging Face LeRobot-compatible episodes for downstream imitation learning.
+
+**Mentor — BetaLabs, IIIT Kottayam**
+
+- Mentor and coordinate technical sub-clubs across multiple domains.
+- Support technical workshops, hackathons, and student-led project initiatives.
+
+---
+
+## GitHub Analytics
+
+<div align="center">
+
+<a href="https://github.com/sawanrepo">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sawanrepo&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub Stats" />
+</a>
+<a href="https://github.com/sawanrepo">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sawanrepo&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Top Languages" />
+</a>
+
+<img src="https://streak-stats.demolab.com?user=sawanrepo&theme=transparent&hide_border=true" alt="GitHub Streak" />
+
+</div>
+
+---
+
+## Let's Connect
+
+I'm interested in AI/ML engineering, computer vision, LLM systems, and opportunities to collaborate on meaningful technical projects.
+
+<div align="center">
+
+<a href="https://github.com/sawanrepo">GitHub</a> •
+<a href="https://www.linkedin.com/in/sawan-kumar-603525326">LinkedIn</a> •
+<a href="mailto:kumarsawan387@gmail.com">Email</a>
+
+**Building practical AI. Experimenting with systems. Learning continuously.**
+
+</div>
